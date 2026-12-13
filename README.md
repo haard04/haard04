@@ -23,7 +23,7 @@
 </br>
 Hello,
 </br>
- <p> I'm Haard Shah, working as a Senior Software Engineer at Heizen (formerly OpenGig), building AI-powered products end to end. I completed my Bachelor's in Computer Engineering from Pandit Deendayal Energy University, Gandhinagar.
+ <p> I'm Haard Shah, working as a Senior Software Engineer at Spry in Bangalore. Before that, I spent close to two years at Heizen (formerly OpenGig), building AI-powered products end to end. I completed my Bachelor's in Computer Engineering from Pandit Deendayal Energy University, Gandhinagar.
 </p>
 
 
@@ -36,7 +36,8 @@ Find my <a href= "https://tinyurl.com/haardresume">Resume</a>
   Experience 🚀
 </h3>
 
-- **Senior Software Engineer** — Heizen, Hyderabad · *April 2026 – Present*
+- **Senior Software Engineer** — Spry, Bangalore · *December 2026 – Present*
+- **Senior Software Engineer** — Heizen, Hyderabad · *April 2026 – December 2026*
 - **Software Engineer** — Heizen, Hyderabad · *July 2025 – March 2026*
 - **SDE Intern** — Heizen, Hyderabad · *January 2025 – June 2025*
 - **Full Stack Development Intern** — Marwiz Tech, Vadodara · *June 2024 – July 2024*
